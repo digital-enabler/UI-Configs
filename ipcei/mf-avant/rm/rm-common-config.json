@@ -16,6 +16,12 @@
       "type": "ngsi-ld",
       "name": "NGSI ENTITY",
       "icon": "mdi-vector-circle"
+    },
+    {
+      "type":"dt-modeller",
+      "name":"DT Modeller",
+      "icon": "mdi-graph-outline"
+
     }
   ],
   "actions": [
